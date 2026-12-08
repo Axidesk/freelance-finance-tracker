@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://axidesk.github.io/freelance-finance-tracker/sitemap.xml
